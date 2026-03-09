@@ -1,0 +1,1 @@
+robocopy sounds dist\cube_countdown\sounds /E

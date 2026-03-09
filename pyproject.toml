@@ -1,0 +1,15 @@
+[project]
+name = "cubecountdown"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "accessible-output2==0.16",
+    "pyinstaller>=6.19.0",
+    "sound-lib",
+    "wxpython>=4.2.5",
+]
+
+[tool.uv.sources]
+sound-lib = { git = "https://github.com/samtupy/sound_lib_macos_fixes.git" }
